@@ -1,0 +1,8 @@
+boto3==1.42.21
+langchain==1.2.1
+langchain_aws==1.2.0
+langchain_classic==1.0.1
+langchain_community==0.4.1
+langchain_core==1.2.6
+langchain_text_splitters==1.1.0
+langgraph==1.0.5
